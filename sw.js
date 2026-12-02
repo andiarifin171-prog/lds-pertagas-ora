@@ -1,5 +1,5 @@
 // Naikkan versi cache setiap kali aplikasi diperbarui
-const CACHE_NAME = 'lds-dispatch-ora-v5';
+const CACHE_NAME = 'lds-dispatch-ora-v6';
 const ASSETS = [
   './',
   './index.html',
